@@ -1,0 +1,19 @@
+redis:
+  host: 192.168.0.239
+  port: 6379
+  password: "123456"
+  database: 1
+  timeoutMs: 10000
+client:
+  connectTimeoutMs: 3000
+  requestTimeoutMs: 5000
+  reconnectIntervalMs: 5000
+server:
+  host: 0.0.0.0
+  port: 18080
+scan:
+  basePackages:
+    - com.chenjiang.rpc.test
+mode:
+  enableClient: true
+  enableServer: true
